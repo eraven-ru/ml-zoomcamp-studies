@@ -1,2 +1,4 @@
-/.venv
+/.venv*
 /.idea
+/homework/08-neural-networks/data/*
+/studies/08-neural-networks/dataset/

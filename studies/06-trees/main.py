@@ -647,7 +647,7 @@ xgb_params = {
 model = xgb.train(xgb_params, dfulltrain, num_boost_round=175)
 y_pred = model.predict(dtest)
 
-auc = roc_auc_score(y_test, y_pred)
+auc = roc_auc_score(y_test, y_pred, r2)
 
 print()
 print('final xgboost model auc (test score): ', auc)
